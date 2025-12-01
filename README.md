@@ -1,0 +1,2 @@
+# PLP_AI_For_Software_Engineering_Week_8_-Final_Assignment
+This assignment requires you to demonstrate comprehensive understanding of AI Agents, their development frameworks, applications across industries, business implications, and future challenges. You will analyze theoretical concepts, evaluate practical implementations, and propose innovative solutions to real-world problems using AI Agent technology
